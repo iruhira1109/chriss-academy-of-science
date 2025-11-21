@@ -1,2 +1,2 @@
 # chriss-academy-of-science
-this is a websiteof science.
+this is a website of science.
